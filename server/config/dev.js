@@ -15,10 +15,12 @@ module.exports = {
     minioURL: '139.150.8.82',
     minioBucket: 'chaiimage',
     // MQTT 브로커 접속
-    mqttURL: 'mqtt://chaidev.atcrk.co.kr:1883',
+    // mqttURL: 'mqtt://chaidev.atcrk.co.kr:1883',
+    // MQTT 브로커 접속 (pnt 운영계)
+    mqttURL: 'mqtt://pnt.atcrk.co.kr:1883',
     // 브로커 계정 정보는 고유해야함 -> 테스트 장비 매장
-    mqttID: 'pnt',
-    mqttPW: 'chai',
+    mqttID: 'harimai',
+    mqttPW: 'harimai1!',
 
     // 사원증(RFID) 매장 브로커ID
 
@@ -44,10 +46,11 @@ module.exports = {
     deviceIdx: 'DE17937564287862254', // 하림 냉동
 
     // PNT RestAPI 연결
-    restApi: 'https://apichaidev.atcrk.co.kr/api/v1',
+    // restApi: 'https://apichaidev.atcrk.co.kr/api/v1',
+    restApi: 'https://apipnt.atcrk.co.kr/api/v1',
     // userId: 'chaitest',   // 냉장용
-    userId: 'chaitest2',   // 냉동용
-    userPassword: 'iljin123!',
+    userId: 'crkaifreeze',   // 냉동용
+    userPassword: 'crkaifreeze1!',
     get jwtToken() {
         return process.env.JWT_TOKEN;
     },
